@@ -1,0 +1,7 @@
+{
+  "name": "Phoria // Anime Merch Intelligence Hub",
+  "description": "Internal anime merchandise intelligence hub for specialized importer and manufacturer in Bangladesh with Anime Cyber Lock Screen, Jikan MAL ingestion, mathematical opportunity scoring, fan pulse tracking, and competitor price matrix.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
